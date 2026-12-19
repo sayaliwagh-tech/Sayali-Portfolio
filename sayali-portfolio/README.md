@@ -4,7 +4,7 @@ Welcome to my personal portfolio! This website showcases my skills, projects, ed
 
 ## 🌐 Live Portfolio
 
-[Visit My Portfolio](https://sayaliwag-tech.github.io/Sayali-Portfolio/)
+[Visit My Portfolio](https://sayaliwagh-tech.github.io/Sayali-Portfolio/)
 
 ## 👩‍💻 About Me
 
@@ -28,7 +28,7 @@ I'm a B.Tech graduate in Computer Science and Engineering, specializing in Artif
 
 1. Clone this repository:
    ```bash
-   git clone https://github.com/sayaliwag-tech/Sayali-Portfolio.git
+   git clone https://github.com/sayaliwagh-tech/Sayali-Portfolio.git
    ```
 2. Open the project folder in VS Code.
 3. Open `index.html` using Live Server.
@@ -36,5 +36,5 @@ I'm a B.Tech graduate in Computer Science and Engineering, specializing in Artif
 ## 📬 Connect With Me
 
 - **LinkedIn:** [Sayali Wagh](https://www.linkedin.com/in/waghsayali/)
-- **GitHub:** [sayaliwag-tech](https://github.com/sayaliwag-tech)
+- **GitHub:** [sayaliwagh-tech](https://github.com/sayaliwagh-tech)
 - **Email:** sayaliwagh064@gmail.com
