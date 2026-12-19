@@ -1,19 +1,40 @@
-# Sayali Wagh — Portfolio Website
+# Sayali Wagh | Personal Portfolio
 
-## Run locally
-1. Extract the ZIP file.
-2. Open the `sayali-portfolio` folder in Visual Studio Code.
-3. Open `index.html` in a browser, or use the VS Code Live Server extension.
-4. Edit `index.html`, `style.css`, and `script.js` as needed.
+Welcome to my personal portfolio! This website showcases my skills, projects, education, and learning journey in **Data Analytics, Python Development, and Artificial Intelligence**.
 
-## Personalize before publishing
-- Replace `YOUR_EMAIL@example.com` in `index.html` with your real email address.
-- Add your own `assets/profile.jpg` if you want a photo; the current design uses initials and does not require an image.
-- Add your final resume as `assets/resume.pdf` and add a resume link/button where you want it.
-- Replace the generic GitHub profile links on project cards with each exact project repository URL.
-- Verify all project descriptions, internship dates, and metrics before publishing.
+## 🌐 Live Portfolio
 
-## Files
-- `index.html` — page content and structure
-- `style.css` — responsive dark theme and layout
-- `script.js` — mobile navigation and scroll reveal animations
+[Visit My Portfolio](https://sayaliwag-tech.github.io/Sayali-Portfolio/)
+
+## 👩‍💻 About Me
+
+I'm a B.Tech graduate in Computer Science and Engineering, specializing in Artificial Intelligence and Machine Learning. I enjoy working with data, building practical applications, and exploring AI-powered solutions.
+
+## 🛠️ Technologies Used
+
+- HTML5
+- CSS3
+- JavaScript
+- Responsive Web Design
+
+## 📂 Project Structure
+
+- `index.html` – Website structure and content
+- `style.css` – Styling and responsive design
+- `script.js` – Interactive functionality and animations
+- `assets/` – Images, resume, and other resources
+
+## 🚀 Run Locally
+
+1. Clone this repository:
+   ```bash
+   git clone https://github.com/sayaliwag-tech/Sayali-Portfolio.git
+   ```
+2. Open the project folder in VS Code.
+3. Open `index.html` using Live Server.
+
+## 📬 Connect With Me
+
+- **LinkedIn:** [Sayali Wagh](https://www.linkedin.com/in/waghsayali/)
+- **GitHub:** [sayaliwag-tech](https://github.com/sayaliwag-tech)
+- **Email:** sayaliwagh064@gmail.com
