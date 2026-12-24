@@ -6,7 +6,6 @@
   <meta name="description" content="Sayali Wagh — Data Analytics, AI/ML and Generative AI portfolio.">
   <title>Sayali Wagh | Data Analyst & AI/ML Enthusiast</title>
 
-
   <meta name="description" content="Explore Sayali Wagh's portfolio featuring Data Analytics, Python, SQL, Power BI, Machine Learning and Generative AI projects.">
 
   <meta name="author" content="Sayali Wagh">
@@ -19,28 +18,33 @@
 
   <meta property="og:type" content="website">
 
-
-
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
   <link href="https://fonts.googleapis.com/css2?family=DM+Sans:wght@400;500;600;700&family=Space+Grotesk:wght@400;500;600;700&display=swap" rel="stylesheet">
   <link rel="stylesheet" href="style.css">
-  <link
-    rel="stylesheet"
-    href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"
-  />
+  <link rel="stylesheet" href="https://cdn.jsdelivr.net/gh/devicons/devicon@latest/devicon.min.css"/>
+
 </head>
+
 <body>
+
   <div class="scroll-progress" id="scrollProgress"></div>
   <div class="ambient ambient-one"></div>
   <div class="ambient ambient-two"></div>
 
+
+  <!-- ==== Navbar ==== -->
   <header class="site-header">
     <nav class="nav container" aria-label="Main navigation">
       <a class="logo" href="#home">SSW<span>.</span></a>
-      <button class="menu-toggle" id="menuToggle" aria-label="Toggle navigation" aria-expanded="false">
-        <span></span><span></span><span></span>
+
+      <button class="menu-toggle" id="menuToggle" 
+        aria-label="Toggle navigation" aria-expanded="false">
+        <span></span>
+        <span></span>
+        <span></span>
       </button>
+
       <div class="nav-links" id="navLinks">
         <a href="#about">About</a>
         <a href="#skills">Skills</a>
@@ -48,13 +52,16 @@
         <a href="#experience">Journey</a>
         <a href="#contact" class="nav-cta">Let's connect <span>↗</span></a>
       </div>
+
     </nav>
   </header>
 
   <main>
     <section class="hero container" id="home">
       <div class="hero-copy reveal">
-        <div class="eyebrow"><span class="status-dot"></span> OPEN TO OPPORTUNITIES</div>
+        <div class="eyebrow">
+          <span class="status-dot"></span> OPEN TO OPPORTUNITIES
+        </div>
         <p class="hero-kicker">Hello, I'm</p>
         <h1>Sayali <span>Wagh.</span></h1>
         <h2>
@@ -63,7 +70,7 @@
             I'm a <span id="typingText">Data Analyst</span>
           </span>
           <span class="typing-cursor">|</span>
-          </h2>
+        </h2>
         <p class="hero-description">
           B.Tech graduate in Computer Science and Engineering (AI &amp; ML), interested in
           Data Analytics, Machine Learning and Generative AI. I enjoy solving problems
@@ -84,9 +91,14 @@
         </div>
       </div>
       <div class="hero-visual reveal">
-        <div class="orbit orbit-one"></div><div class="orbit orbit-two"></div>
+        <div class="orbit orbit-one"></div>
+        <div class="orbit orbit-two"></div>
         <div class="profile-card">
-          <div class="profile-top"><span>DATA</span><span>×</span><span>AI</span></div>
+          <div class="profile-top">
+            <span>DATA</span>
+            <span>×</span>
+            <span>AI</span>
+          </div>
           <img
             src="assets/profile.jpg"
             alt="Sayali Wagh"
@@ -130,15 +142,11 @@
           <h3><span class="counter" data-target="4">0</span></h3>
           <p>Core Interest Areas</p>
         </div>
-
       </div>
     </section>
 
 
-
-
-
-
+    <!-- ==== About ==== -->
     <section class="section container" id="about">
 
       <div class="section-heading reveal">
@@ -148,7 +156,7 @@
 
       <div class="about-grid">
 
-        <!-- Left: Introduction -->
+        <!-- ==== Left: Introduction ==== -->
         <div class="about-copy panel reveal">
 
           <span class="about-badge">
@@ -192,7 +200,7 @@
 
         </div>
 
-        <!-- Right: Highlights -->
+        <!-- ==== Right: Highlights ==== -->
         <div class="about-highlights reveal">
 
           <div class="highlight-card">
@@ -234,16 +242,22 @@
               <span>Streamlit</span>
             </div>
           </div>
-
         </div>
-
       </div>
     </section>
 
+
+    <!-- ==== Skills ==== -->
     <section class="section section-soft" id="skills">
       <div class="container">
-        <div class="section-heading reveal"><p class="section-label">02 / TOOLKIT</p><h2>Skills I work <span>with.</span></h2><p class="section-intro">A growing toolkit across analytics, programming and applied AI.</p></div>
+        <div class="section-heading reveal"><p class="section-label">02 / TOOLKIT</p>
+          <h2>Skills I work 
+            <span>with.</span>
+          </h2>
+          <p class="section-intro">A growing toolkit across analytics, programming and applied AI.</p>
+        </div>
         <div class="skills-grid">
+
           <article 
             class="skill-card reveal">
               <div class="skill-icon">
@@ -259,6 +273,7 @@
                   <span>Django</span>
                 </div>
           </article>
+
           <article class="skill-card reveal">
             <div class="skill-icon">
               <i class="devicon-pandas-plain colored"></i>
@@ -275,6 +290,7 @@
               <span>Matplotlib</span>
             </div>
           </article>
+
           <article class="skill-card reveal">
             <div class="skill-icon">
               <i class="devicon-tensorflow-original colored"></i>
@@ -290,6 +306,7 @@
               <span>NLP Fundamentals</span>
             </div>
           </article>
+
           <article class="skill-card reveal">
             <div class="skill-icon">
               <span class="ai-icon">AI</span>
@@ -308,6 +325,7 @@
               <span>Jupyter</span>
             </div>
           </article>
+
           <article class="skill-card reveal">
             <div class="skill-icon">
               <i class="devicon-html5-plain colored"></i>
@@ -329,39 +347,176 @@
       </div>
     </section>
 
+    <!-- ==== Projects ==== -->
     <section class="section container" id="projects">
-      <div class="section-heading reveal"><p class="section-label">03 / SELECTED WORK</p><h2>Projects that bring ideas <span>to life.</span></h2><p class="section-intro">A selection of projects where I applied my skills to practical problems.</p></div>
+      <div class="section-heading reveal">
+        <p class="section-label">03 / SELECTED WORK</p>
+        <h2>Projects that bring ideas 
+          <span>to life.</span>
+        </h2>
+        <p class="section-intro">A selection of projects where I applied my skills to practical problems.</p>
+      </div>
       <div class="projects-grid">
+
         <article class="project-card project-featured reveal">
-          <div class="project-art art-ai"><span class="art-label">FEATURED PROJECT</span><div class="document-visual"><div class="doc-line"></div><div class="doc-line short"></div><div class="doc-line"></div><div class="doc-stamp">AI</div><div class="doc-result">Extracted data <b>✓</b></div></div></div>
-          <div class="project-content"><div class="project-meta"><span>GENERATIVE AI</span><span>01</span></div><h3>AI Document Information Extractor</h3><p>Built an application that extracts structured information from documents using OCR and LLMs. Includes invoice field extraction, validation and CSV/JSON export.</p><div class="tag-list"><span>Python</span><span>Tesseract OCR</span><span>OpenAI API</span><span>Ollama</span><span>Streamlit</span></div><a class="project-link" href="https://github.com/sayaliwag-tech" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div>
+          <div class="project-art art-ai">
+            <span class="art-label">FEATURED PROJECT</span>
+            <div class="document-visual">
+              <div class="doc-line"></div>
+              <div class="doc-line short"></div>
+              <div class="doc-line"></div>
+              <div class="doc-stamp">AI</div>
+              <div class="doc-result">Extracted data <b>✓</b></div>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span>GENERATIVE AI</span>
+              <span>01</span>
+            </div>
+            <h3>AI Document Information Extractor</h3>
+            <p>Built an application that extracts structured information from documents using OCR and LLMs. Includes invoice field extraction, validation and CSV/JSON export.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>Tesseract OCR</span>
+              <span>OpenAI API</span>
+              <span>Ollama</span>
+              <span>Streamlit</span>
+            </div>
+            <a class="project-link" href="https://github.com/sayaliwag-tech" target="_blank" rel="noreferrer">Explore on GitHub ↗</a>
+          </div>
         </article>
+
         <article class="project-card reveal">
-          <div class="project-art art-sentiment"><div class="chart-bars"><i></i><i></i><i></i><i></i><i></i><i></i><i></i></div><div class="chart-caption">CUSTOMER VOICE / 25K REVIEWS</div></div>
-          <div class="project-content"><div class="project-meta"><span>DATA ANALYTICS</span><span>02</span></div><h3>Customer Sentiment Analysis</h3><p>Analyzed 25,000 customer reviews to understand sentiment distribution, ratings and review patterns using Python, SQL and Power BI.</p><div class="tag-list"><span>Python</span><span>SQL</span><span>Pandas</span><span>Power BI</span></div><a class="project-link" href="https://github.com/sayaliwagh-tech/Customer-Sentiment-Analysis" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div>
+          <div class="project-art art-sentiment">
+            <div class="chart-bars">
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+              <i></i>
+            </div>
+            <div class="chart-caption">CUSTOMER VOICE / 25K REVIEWS</div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span>DATA ANALYTICS</span>
+              <span>02</span>
+            </div>
+            <h3>Customer Sentiment Analysis</h3>
+            <p>Analyzed 25,000 customer reviews to understand sentiment distribution, ratings and review patterns using Python, SQL and Power BI.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>SQL</span>
+              <span>Pandas</span>
+              <span>Power BI</span>
+            </div>
+            <a class="project-link" href="https://github.com/sayaliwagh-tech/Customer-Sentiment-Analysis" target="_blank" rel="noreferrer">Explore on GitHub ↗</a>
+          
+          </div>
         </article>
+
         <article class="project-card reveal">
-          <div class="project-art art-health"><div class="health-number">5,190 <small>records explored</small></div><div class="health-pulse">⌁ ━━━ ◇ ━━━ ⌁</div></div>
-          <div class="project-content"><div class="project-meta"><span>DATA ANALYTICS</span><span>03</span></div><h3>Healthcare Doctor Visits Analysis</h3><p>Explored 5,190 healthcare records to analyze doctor-visit patterns and identify useful trends through data analysis.</p><div class="tag-list"><span>Python</span><span>Pandas</span><span>Data Visualization</span></div><a class="project-link" href="https://github.com/sayaliwagh-tech/Healthcare-Analytics-Doctor-Visits" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div>
+          <div class="project-art art-health">
+            <div class="health-number">5,190 <small>records explored</small></div>
+            <div class="health-pulse">⌁ ━━━ ◇ ━━━ ⌁</div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span>DATA ANALYTICS</span>
+              <span>03</span>
+            </div>
+            <h3>Healthcare Doctor Visits Analysis</h3>
+            <p>Explored 5,190 healthcare records to analyze doctor-visit patterns and identify useful trends through data analysis.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>Data Visualization</span>
+            </div>
+            <a class="project-link" href="https://github.com/sayaliwagh-tech/Healthcare-Analytics-Doctor-Visits" target="_blank" rel="noreferrer">Explore on GitHub ↗</a>
+          </div>
         </article>
+
         <article class="project-card reveal">
-          <div class="project-art art-agri"><div class="season-wheel"><span>SPRING</span><b>SEASONAL<br>INSIGHTS</b><span>HARVEST</span></div></div>
-          <div class="project-content"><div class="project-meta"><span>DATA EXPLORATION</span><span>04</span></div><h3>Seasonal Agriculture Performance Analysis</h3><p>Analyzed 4,000 records to explore crop performance across winter, summer and rainy seasons and compare seasonal outcomes.</p><div class="tag-list"><span>Python</span><span>Pandas</span><span>EDA</span><span>Visualization</span></div><a class="project-link" href="https://github.com/sayaliwagh-tech/Seasonal-Agriculture-Performance-Analysis" target="_blank" rel="noreferrer">Explore on GitHub ↗</a></div>
+          <div class="project-art art-agri">
+            <div class="season-wheel">
+              <span>SPRING</span>
+              <b>SEASONAL<br>INSIGHTS</b>
+              <span>HARVEST</span>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span>DATA EXPLORATION</span>
+              <span>04</span>
+            </div>
+            <h3>Seasonal Agriculture Performance Analysis</h3>
+            <p>Analyzed 4,000 records to explore crop performance across winter, summer and rainy seasons and compare seasonal outcomes.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>Pandas</span>
+              <span>EDA</span>
+              <span>Visualization</span>
+            </div>
+            <a class="project-link" href="https://github.com/sayaliwagh-tech/Seasonal-Agriculture-Performance-Analysis" target="_blank" rel="noreferrer">Explore on GitHub ↗</a>
+          </div>
         </article>
+        
         <article class="project-card reveal">
-          <div class="project-art art-churn"><div class="churn-ring"><strong>80.38%</strong><small>MODEL ACCURACY</small></div></div>
-          <div class="project-content"><div class="project-meta"><span>MACHINE LEARNING</span><span>05</span></div><h3>Customer Churn Prediction</h3><p>Developed a classification workflow to identify customers at risk of churn, using preprocessing, Logistic Regression and model evaluation.</p><div class="tag-list"><span>Python</span><span>Scikit-learn</span><span>Logistic Regression</span><span>ML</span></div><a class="project-link" href="https://github.com/sayaliwagh-tech/Customer-Churn-Prediction" target="_blank" rel="noreferrer">View repository ↗</a></div>
+          <div class="project-art art-churn">
+            <div class="churn-ring">
+              <strong>80.38%</strong>
+              <small>MODEL ACCURACY</small>
+            </div>
+          </div>
+          <div class="project-content">
+            <div class="project-meta">
+              <span>MACHINE LEARNING</span>
+              <span>05</span>
+            </div>
+            <h3>Customer Churn Prediction</h3>
+            <p>Developed a classification workflow to identify customers at risk of churn, using preprocessing, Logistic Regression and model evaluation.</p>
+            <div class="tag-list">
+              <span>Python</span>
+              <span>Scikit-learn</span>
+              <span>Logistic Regression</span>
+              <span>ML</span>
+            </div>
+            <a class="project-link" href="https://github.com/sayaliwagh-tech/Customer-Churn-Prediction" target="_blank" rel="noreferrer">View repository ↗</a>
+          </div>
         </article>
       </div>
-      <p class="project-note">Project links currently point to your GitHub profile or known repository. Replace the profile links with each project's exact repository URL when ready.</p>
     </section>
 
     <section class="section section-soft" id="experience">
       <div class="container">
-        <div class="section-heading reveal"><p class="section-label">04 / MY JOURNEY</p><h2>Learning, building &amp; <span>growing.</span></h2></div>
+        <div class="section-heading reveal">
+          <p class="section-label">04 / MY JOURNEY</p>
+          <h2>Learning, building &amp; 
+            <span>growing.</span>
+          </h2>
+        </div>
         <div class="timeline">
-          <div class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">2022 — 2026</div><div class="timeline-body"><h3>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3><p class="timeline-place">Dr. Babasaheb Ambedkar Technological University, Lonere</p><p>Focused on computer science, artificial intelligence and machine learning foundations.</p></div></div>
-          <div class="timeline-item reveal"><div class="timeline-marker"></div><div class="timeline-date">AUG 2026 — SEP 2026</div><div class="timeline-body"><h3>Data Analytics Virtual Internship</h3><p class="timeline-place">VOIS – Edunet Foundation</p><p>Virtual learning experience focused on data analytics.</p></div></div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">2022 — 2026</div>
+            <div class="timeline-body">
+              <h3>B.Tech — Computer Science &amp; Engineering (AI &amp; ML)</h3>
+              <p class="timeline-place">Dr. Babasaheb Ambedkar Technological University, Lonere</p>
+              <p>Focused on computer science, artificial intelligence and machine learning foundations.</p>
+            </div>
+          </div>
+          <div class="timeline-item reveal">
+            <div class="timeline-marker"></div>
+            <div class="timeline-date">AUG 2026 — SEP 2026</div>
+            <div class="timeline-body">
+              <h3>Data Analytics Virtual Internship</h3>
+              <p class="timeline-place">VOIS – Edunet Foundation</p>
+              <p>Virtual learning experience focused on data analytics.</p>
+            </div>
+          </div>
         </div>
       </div>
     </section>
@@ -369,13 +524,16 @@
     <section class="contact-section" id="contact">
       <div class="container contact-inner reveal">
         <p class="section-label">05 / CONTACT</p>
-        <h2>Have an opportunity<br>or an idea? <span>Let's talk.</span></h2>
+        <h2>Have an opportunity<br>or an idea? 
+          <span>Let's talk.</span>
+        </h2>
         <p>I’m open to entry-level opportunities in Data Analytics, Python, AI/ML and Generative AI.</p>
         <div class="contact-actions">
-          <a class="button button-primary" href="mailto:sayaliwagh064@gmail.com" id="emailLink">Email me <span>↗</span></a>
+          <a class="button button-primary" href="mailto:sayaliwagh064@gmail.com" id="emailLink">Email me 
+            <span>↗</span>
+          </a>
           <a class="button button-ghost" href="https://linkedin.com/in/waghsayali" target="_blank" rel="noreferrer">Connect on LinkedIn ↗</a>
         </div>
-        
       </div>
     </section>
   </main>
@@ -403,7 +561,6 @@
   <!-- Premium Custom Cursor -->
   <div class="cursor-dot" id="cursorDot"></div>
   <div class="cursor-outline" id="cursorOutline"></div>
-
 
 
 </body>

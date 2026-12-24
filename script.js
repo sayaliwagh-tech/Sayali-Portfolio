@@ -13,6 +13,7 @@ navLinks.querySelectorAll("a").forEach((link) => {
   });
 });
 
+
 // Reveal sections as they enter the viewport.
 const revealObserver = new IntersectionObserver((entries, observer) => {
   entries.forEach((entry) => {
@@ -26,8 +27,6 @@ const revealObserver = new IntersectionObserver((entries, observer) => {
 document.querySelectorAll(".reveal").forEach((element) => revealObserver.observe(element));
 
 
-
-
 // ===== Premium Typing Effect =====
 document.addEventListener("DOMContentLoaded", () => {
   const typingText = document.getElementById("typingText");
@@ -38,6 +37,7 @@ document.addEventListener("DOMContentLoaded", () => {
     "Data Analyst",
     "Python Developer",
     "AI/ML Enthusiast",
+    "Data Scientist",
     "Generative AI Developer"
   ];
 
@@ -72,12 +72,6 @@ document.addEventListener("DOMContentLoaded", () => {
 
   typeEffect();
 });
-
-
-
-
-
-
 
 
 
@@ -203,3 +197,21 @@ document.addEventListener("DOMContentLoaded", () => {
       });
     });
 });
+
+
+
+
+// ===== LIGHT / DARK THEME TOGGLE =====
+
+const themeToggle = document.getElementById("themeToggle");
+const themeIcon = document.getElementById("themeIcon");
+const root = document.documentElement;
+
+// Load saved theme or use dark mode by default
+const savedTheme = localStorage.getItem("portfolio-theme") || "dark";
+
+root.setAttribute("data-theme", savedTheme);
+updateThemeIcon(savedTheme);
+
+
+
